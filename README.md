@@ -1,4 +1,12 @@
-# Project 1: Wall Following (W24)
+## 🎥 Team Members
 
-Template code for Project 1: Wall Following. See [project instructions](https://hellorob.org/projects/p1)
-for more details.
+- **Gaurav Adhikari**
+- **Niya Traynham**
+
+---
+
+## 🎥 Demo Videos
+
+### Wall Follow
+
+[▶️ Click to Watch](https://drive.google.com/file/d/1kGVBeZ9FRrGay3oCbY3MbUCJh7MWD-0C/view?usp=sharing)
