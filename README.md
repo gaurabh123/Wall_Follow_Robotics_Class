@@ -2,6 +2,8 @@
 
 - **Gaurav Adhikari**
 - **Niya Traynham**
+- **Manjil Rawal**
+- **Aatman BC**
 
 ---
 
